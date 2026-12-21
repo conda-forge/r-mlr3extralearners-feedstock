@@ -1,17 +1,17 @@
-{% set version = "1.1.0" %}
+{% set version = "1.8.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-mlr3extralearners
-  version: '{{ version|replace("-", "_") }}'
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - https://github.com/mlr-org/mlr3extralearners/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 22fe224092c14912a4176813949281206e2d9ec6a4e7085d79931eea4c04e187
+  sha256: d5d448d413eccd6a33e2ab376345fa142bd785eeb409983fd09c62ab52bad82d
 
 build:
-  number: 2
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
